@@ -24,7 +24,7 @@ A ready-to-use, SEO and accessibility-focused Astro starter template. Built with
 - Markdown and MDX support with comprehensive examples and components
 - Modern OKLCH color system with automatic palette generation from primary/secondary colors
 - Atkinson Hyperlegible font for improved readability and accessibility
-- Lucide icon set via `astro-icon` for consistent, friendly icons
+- Lucide icon set via `astro-icon` for consistent, friendly icons, with fmicon included as an alternative icon set (use `fmicon:*` icons via `astro-icon`)
 - Semantic HTML structure with `Button`, `Link` and `Heading` components
 - Excellent Lighthouse/PageSpeed scores
 - Accessible landmarks such as `header`, `main`, `footer`, `section` and `nav`
